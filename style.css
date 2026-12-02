@@ -1,0 +1,86 @@
+body{
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    user-select: none;
+}
+
+.center{
+    display: flex;
+    gap: 50px;
+}
+
+.left div{
+    padding-bottom: 50px;
+}
+
+.left h1{
+    font-size: 20px;
+}
+
+
+.block{
+    width: 100px;
+    height: 100px;
+
+}
+
+.block:hover{
+    opacity: 2;
+    cursor: pointer;
+}
+
+.block:active{
+    transform: scale(1.02);
+}
+
+.sell{
+    padding: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    border: solid 1px black;
+    margin-bottom: 20px;
+
+}
+
+.sell:hover{
+    cursor: pointer;
+}
+.sell:active{
+    transform: scale(1.02);
+}
+
+.changeU{
+    border-radius: 20px ;
+    border: solid 1px black;
+    padding: 10px;
+}
+
+.changeU:hover{
+    cursor: pointer;
+
+}
+
+.changeU:active{
+    transform: scale(1.02);
+}
+
+.bottom{
+    position: absolute;
+    width: 450px;
+    bottom: 250px;
+    border: 2px solid black;
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+.utils-btn{
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    
+
+}

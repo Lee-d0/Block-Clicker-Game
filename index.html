@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block idle</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="center">
+        <div class="left">
+            <div>
+                <h1 draggable="false">Blocks: <span id="gainB">0</span></h1>
+                <button class="block" id="block" onclick="increamentBlock()"></button>
+            </div>
+        
+            <p>Money: $<span id="Money">0</span></p>
+        </div>
+        <div class="market" id="market" style="display: none;">
+            <div class="sell" id="sell1" onclick="sell1()">Sell[1]</div>
+            <div class="sell" id="sell10" onclick="sell10()">Sell[10]</div>
+            <div class="sell" id="sellAll" onclick="sellAll()">Sell[All]</div>
+            <h2 class="changeU" id="changeU" onclick="changeUpgrades()">Upgrades</h2>
+        </div>
+        <div class="upgrades" id="upgrades" style="display: block;">
+            <div class="sell" onclick="upgradeBpc()">
+                Blocks Per Click + <span id="bpcU">1</span> 
+                <div>Cost: <span id="bpcC">20</span></div>
+            </div>
+            <div class="sell" onclick="upgradeBps()">
+                Blocks Per Second + <span id="bpsU">1</span> 
+                <div>Cost: <span id="bpsC">15</span></div>
+            </div>
+            <h2 class="changeU" id="markets" onclick="changeMarket()">Market</h2>
+        </div>
+
+    </div> 
+    <div class="bottom">
+        <div>BPC: <span id="bpc">1</span></div>
+        <div>BPS: <span id="bps">0</span></div>
+    
+    </div>
+    <div class="utils-btn">
+        <button onclick="save()" class="utils">
+            Save
+        </button>
+        <button onclick="load()" class="utils">
+            Load
+        </button>
+    </div>
+    
+   
+</body>
+</html>
